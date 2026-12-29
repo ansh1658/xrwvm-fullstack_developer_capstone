@@ -1,68 +1,243 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-  <!-- Link the style sheet here -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Us | Dealerships</title>
+
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+
+  <style>
+    body {
+      background-color: #ffffff;
+    }
+
+    .navbar {
+      background-color: #62c9cd;
+      min-height: 1in;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      padding: 25px;
+    }
+
+    .team-card {
+      margin: 0;
+      border: 1px solid #d5d5d5;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .team-card img {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+      margin-top: 20px;
+    }
+
+    .team-card .title {
+      margin: 10px 0 16px;
+      border-radius: 5px;
+    }
+
+    .team-card .card-body {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      overflow-wrap: anywhere;
+    }
+
+    .team-card .card-text {
+      flex-grow: 1;
+    }
+
+    .team-card a {
+      color: #614080;
+    }
+
+    .about-section {
+      width: 85%;
+      max-width: 1200px;
+      margin: 40px auto;
+      border: 1px solid #dddddd;
+      border-radius: 8px;
+    }
+
+    .about-header {
+      padding: 30px 30px 10px;
+      text-align: center;
+    }
+
+    .about-header h1 {
+      color: #614080;
+    }
+
+    @media (max-width: 850px) {
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-section {
+        width: 95%;
+      }
+    }
+  </style>
 </head>
-<div>
-  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
-    <div class="container-fluid">
-      <h2 style="padding-right: 5%;">Dealerships</h2>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarText">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" style="font-size: larger;" href="/about">About Us</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" href="/contact">Contact Us</a>
-          </li>
-        </ul>
-      </div>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid d-flex flex-wrap">
+
+      <h2 style="padding-right: 5%; margin-bottom: 0;">
+        Dealerships
+      </h2>
+
+      <ul class="navbar-nav me-auto flex-row flex-wrap gap-3">
+
+        <li class="nav-item">
+          <a class="nav-link" style="font-size: larger;"
+             href="/">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" style="font-size: larger;"
+             aria-current="page" href="/about">
+            About Us
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" style="font-size: larger;"
+             href="/contact">
+            Contact Us
+          </a>
+        </li>
+
+      </ul>
     </div>
   </nav>
-  
-    <div class="card" style="width: 80%;margin: auto; margin-top:5%;">
-      <div class="banner" name="about-header">
-      <!-- Insert header information here -->
-      </div>
-      <div style="display: flex;flex-direction: row; margin:auto">
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
+
+  <main class="about-section">
+
+    <div class="banner about-header" id="about-header">
+
+      <h1>About Us</h1>
+
+      <h4>Welcome to Best Cars Dealerships</h4>
+
+      <p>
+        We are a nationwide car dealership network offering a wide
+        selection of domestic and imported vehicles across the
+        United States. Our goal is to help customers find reliable
+        vehicles at competitive prices.
+      </p>
+
+      <p>
+        Our dealership review platform helps customers explore
+        dealerships, read customer experiences and share their
+        own reviews to make informed purchasing decisions.
+      </p>
+
+      <h3>Meet Our Team</h3>
+
+    </div>
+
+    <div class="team-grid">
+
+      <div class="card team-card">
+
+        <img class="card-img-top"
+             src="/static/person.png"
+             alt="Michael Anderson profile">
+
         <div class="card-body">
-          <p class="title">Person1</p>
-          <p>Person1 Title</p>
-          <p class="card-text">Some text that explains the person1 in about 2 short sentences</p>
-          <p>person1@example.com</p>
+
+          <p class="title">Michael Anderson</p>
+
+          <h5>General Manager</h5>
+
+          <p class="card-text">
+            Michael oversees dealership operations and business
+            development across our locations. He works with branch
+            managers to maintain consistent customer service.
+          </p>
+
+          <p>
+            <a href="mailto:michael.anderson@example.com">
+              michael.anderson@example.com
+            </a>
+          </p>
+
         </div>
       </div>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
+      <div class="card team-card">
+
+        <img class="card-img-top"
+             src="/static/person.png"
+             alt="Sarah Williams profile">
+
         <div class="card-body">
-          <p class="title">Person2</p>
-          <p>Person2 Title</p>
-          <p class="card-text">Some text that explains the person2 in about 2 short sentences</p>
-          <p>person2@example.com</p>
+
+          <p class="title">Sarah Williams</p>
+
+          <h5>Sales Manager</h5>
+
+          <p class="card-text">
+            Sarah helps customers compare vehicles and explore
+            financing options. She leads our sales team and
+            supports customers throughout the purchasing process.
+          </p>
+
+          <p>
+            <a href="mailto:sarah.williams@example.com">
+              sarah.williams@example.com
+            </a>
+          </p>
+
         </div>
       </div>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
+      <div class="card team-card">
+
+        <img class="card-img-top"
+             src="/static/person.png"
+             alt="David Miller profile">
+
         <div class="card-body">
-          <p class="title">Person3</p>
-          <p>Person3 Title</p>
-          <p class="card-text">Some text that explains the person3 in about 2 short sentences</p>
-          <p>person3@example.com</p>
+
+          <p class="title">David Miller</p>
+
+          <h5>Customer Service Manager</h5>
+
+          <p class="card-text">
+            David manages customer inquiries and after-sales
+            support. He reviews customer feedback and works with
+            dealerships to resolve service-related concerns.
+          </p>
+
+          <p>
+            <a href="mailto:david.miller@example.com">
+              david.miller@example.com
+            </a>
+          </p>
+
         </div>
       </div>
+
     </div>
-    </div>
-    </div>
-    
-</div>
+
+  </main>
+
+</body>
 
 </html>

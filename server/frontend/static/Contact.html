@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Us | Dealerships</title>
+
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+
+  <style>
+    body {
+      background-color: #ffffff;
+    }
+
+    .navbar {
+      background-color: #62c9cd;
+      min-height: 1in;
+    }
+
+    .contact-card {
+      width: 80%;
+      max-width: 1000px;
+      margin: 40px auto;
+      border: 1px solid #dddddd;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .dealership-banner {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .contact-content {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      align-items: center;
+      gap: 25px;
+      padding: 30px;
+    }
+
+    .contact-image {
+      width: 100%;
+      max-width: 280px;
+      display: block;
+      margin: auto;
+      object-fit: contain;
+    }
+
+    .contact-details {
+      color: #614080;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-details h1 {
+      margin-bottom: 20px;
+    }
+
+    .contact-details p {
+      color: #333333;
+      margin-bottom: 15px;
+    }
+
+    .contact-details a {
+      color: #614080;
+    }
+
+    @media (max-width: 768px) {
+      .contact-card {
+        width: 95%;
+      }
+
+      .contact-content {
+        grid-template-columns: 1fr;
+        padding: 20px;
+      }
+
+      .contact-image {
+        max-width: 180px;
+      }
+
+      .dealership-banner {
+        height: 160px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light">
+
+    <div class="container-fluid d-flex flex-wrap">
+
+      <h2 style="padding-right: 5%; margin-bottom: 0;">
+        Dealerships
+      </h2>
+
+      <ul class="navbar-nav me-auto flex-row flex-wrap gap-3">
+
+        <li class="nav-item">
+          <a class="nav-link" style="font-size: larger;"
+             href="/">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" style="font-size: larger;"
+             href="/about">
+            About Us
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" style="font-size: larger;"
+             aria-current="page" href="/contact">
+            Contact Us
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="card contact-card">
+
+      <img class="card-img-top dealership-banner"
+           src="/static/cars.jpeg"
+           alt="Vehicles available at our dealerships">
+
+      <div class="contact-content">
+
+        <div>
+          <img class="contact-image"
+               src="/static/contactus.png"
+               alt="Contact our customer support team">
+        </div>
+
+        <div class="contact-details">
+
+          <h1>Contact Us</h1>
+
+          <h4>Best Cars Dealerships</h4>
+
+          <p>
+            Have questions about our vehicles, dealerships or
+            customer reviews? Our team is here to help you.
+          </p>
+
+          <hr>
+
+          <p>
+            <strong>Customer Service</strong><br>
+            <a href="mailto:support@example.com">
+              support@example.com
+            </a>
+          </p>
+
+          <p>
+            <strong>Sales Department</strong><br>
+            <a href="mailto:sales@example.com">
+              sales@example.com
+            </a>
+          </p>
+
+          <p>
+            <strong>Public Relations</strong><br>
+            <a href="mailto:pr@example.com">
+              pr@example.com
+            </a>
+          </p>
+
+          <p>
+            <strong>Phone</strong><br>
+            <a href="tel:+13125550147">
+              +1 (312) 555-0147
+            </a>
+          </p>
+
+          <p>
+            <strong>Head Office</strong><br>
+            1234 Automotive Avenue<br>
+            Chicago, IL 60601<br>
+            United States
+          </p>
+
+          <p>
+            <strong>Business Hours</strong><br>
+            Monday – Friday: 9:00 AM – 6:00 PM<br>
+            Saturday: 10:00 AM – 4:00 PM<br>
+            Sunday: Closed
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+</body>
+
+</html>
